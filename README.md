@@ -1,1 +1,1 @@
-# roboshop-docker-compose-optimal
+# roboshop-docker optimal images
